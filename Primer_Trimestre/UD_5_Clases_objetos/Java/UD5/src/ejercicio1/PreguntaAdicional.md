@@ -1,0 +1,1 @@
+Todos los atributos pueden cambiar durante la ejecución del programa
