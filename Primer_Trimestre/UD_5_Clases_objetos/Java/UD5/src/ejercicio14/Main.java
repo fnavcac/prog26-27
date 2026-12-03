@@ -9,11 +9,11 @@ package ejercicio14;
 public class Main {
     public static void main(String[] args) {
         
-        Productos producto1 = new Productos();
+        Producto producto1 = new Producto();
         
-        Productos producto2 = new Productos();
+        Producto producto2 = new Producto();
         
-        Productos producto3 = new Productos();
+        Producto producto3 = new Producto();
         
         
         producto1.nombre = "Lapiz";

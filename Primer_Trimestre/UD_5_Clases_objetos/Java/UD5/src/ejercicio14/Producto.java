@@ -1,12 +1,13 @@
 
 package ejercicio14;
 
+
 /**
  *
  * @author 03_1DAW
  */
 
-public class Productos {
+public class Producto {
     
     String nombre;
     
