@@ -40,7 +40,11 @@ public class UtilidadesMatematicas {
     
     public static int mayor(int a, int b) {
         
+        int mayor = a;
         
+        if(b > a) mayor = b;
+        
+        return mayor;
         
     }
     
