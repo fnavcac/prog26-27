@@ -16,7 +16,15 @@ public class Persona {
     public Persona(String nombre, int edad) {
         
         this.nombre = nombre;
-        this.edad =  edad;
+        if(edad >= 0) this.edad =  edad;
+        
+        //this.setEdad(edad);
+        
+    }
+    
+    public Persona() {
+        
+        
         
     }
     
@@ -42,6 +50,8 @@ public class Persona {
     public void setEdad(int edad) {
         
         if(edad >= 0) this.edad = edad;
+        
+        //this.edad = Math.abs(edad);
         
     }
     
