@@ -7,7 +7,7 @@ package ejercicio31;
  */
 
 public class ConversorTemperaturas {
-    
+        
     public static double celsiusAFahrenheit(double celsius) {
         
         double fahrenheit = (celsius * (9/5)) + 32;
