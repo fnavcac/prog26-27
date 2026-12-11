@@ -10,9 +10,11 @@ public class CalculadoraNotas {
     
     public static boolean esAprobado(double nota) {
         
-        boolean aprobado = false;
+        boolean aprobado;
         
-        if (nota >= 5) return aprobado;
+        if (nota >= 5.0) aprobado=true;
+        
+        else aprobado = false;
         
         return aprobado;
         

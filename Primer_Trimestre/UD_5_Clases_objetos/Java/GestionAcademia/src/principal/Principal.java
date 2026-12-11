@@ -20,14 +20,14 @@ public class Principal {
         Alumno a3 = new Alumno("Pepe", 0.5);
         
     
-        System.out.println("El alumno " + a1.getNombre() + "\nHa aprobado? " + CalculadoraNotas.esAprobado(a1.getNota()));
+        System.out.println("\nEl alumno " + a1.getNombre() + "\nHa aprobado? " + CalculadoraNotas.esAprobado(a1.getNota()));
         
-        System.out.println("El alumno " + a2.getNombre() + "\nHa aprobado? " + CalculadoraNotas.esAprobado(a2.getNota()));
+        System.out.println("\nEl alumno " + a2.getNombre() + "\nHa aprobado? " + CalculadoraNotas.esAprobado(a2.getNota()));
         
-        System.out.println("El alumno " + a3.getNombre() + "\nHa aprobado? " + CalculadoraNotas.esAprobado(a3.getNota()));
+        System.out.println("\nEl alumno " + a3.getNombre() + "\nHa aprobado? " + CalculadoraNotas.esAprobado(a3.getNota()));
         
         
-        System.out.println("Nota media: " + CalculadoraNotas.calcularMedia(a1.getNota(), a3.getNota()));
+        System.out.println("\nNota media: " + CalculadoraNotas.calcularMedia(a1.getNota(), a3.getNota()));
         
     }
     
