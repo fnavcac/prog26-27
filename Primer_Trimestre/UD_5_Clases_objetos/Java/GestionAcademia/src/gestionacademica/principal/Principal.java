@@ -1,8 +1,8 @@
 
-package principal;
+package gestionacademica.principal;
 
-import modelo.Alumno;
-import utilidades.CalculadoraNotas;
+import gestionacademica.modelo.Alumno;
+import gestionacademica.utilidades.CalculadoraNotas;
 
 /**
  *

@@ -1,5 +1,5 @@
 
-package utilidades;
+package gestionacademica.utilidades;
 
 /**
  *
