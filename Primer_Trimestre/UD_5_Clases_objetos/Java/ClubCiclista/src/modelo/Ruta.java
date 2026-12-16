@@ -29,7 +29,7 @@ public class Ruta {
     
     public void mostrarInformacion() {
         
-        System.out.println("Nombre: "+nombre+"\nDistancia en kilometros: "+getDisKilometro()+"\nDesnivel: "+desnivel+"\nDificultad: "+d1);
+        System.out.println("\nNombre: "+nombre+"\nDistancia en kilometros: "+getDisKilometro()+"\nDesnivel: "+desnivel+"\nDificultad: "+d1);
         
     }
 

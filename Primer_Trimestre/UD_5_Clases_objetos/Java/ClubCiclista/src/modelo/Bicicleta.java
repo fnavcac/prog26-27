@@ -33,7 +33,7 @@ public class Bicicleta {
     }
     
     public void mostrarInformacion(){
-        System.out.println("Marca: "+marca+"\nModelo: "+modelo+"\nTipo de bicicleta: "+b1+"\nPeso: "+peso);
+        System.out.println("\nMarca: "+marca+"\nModelo: "+modelo+"\nTipo de bicicleta: "+b1+"\nPeso: "+peso);
     }
 
     public TipoBicicleta getB1() {

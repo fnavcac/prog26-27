@@ -3,6 +3,8 @@ package principal;
 
 import modelo.*;
 
+import utilidadesciclismo.FormateadorTiempo;
+
 /**
  *
  * @author 03_1DAW
@@ -44,6 +46,13 @@ public class Principal {
         
         System.out.println("Inscripcion: " +Inscripcion.getNumInscripciones());
         
+        FormateadorTiempo formateador1 = new FormateadorTiempo();
+        
+        String for1 = formateador1.formatear(i1.CalcularTiempoEstimado());
+        String for2 = formateador1.formatear(i2.CalcularTiempoEstimado());
+        
+        System.out.println("\nTiempo formateado: " +for1);
+        System.out.println("Tiempo formateado: " +for2);
     }
     
 }

@@ -23,7 +23,8 @@ public class Ciclista {
     
     public void mostrarInformacion() {
         
-        System.out.println("Nombre: "+nombre+"\nEdad: "+edad+"\nBicicleta: "+bicicleta);
+        System.out.println("\nNombre: "+nombre+"\nEdad: "+edad+"\nBicicleta: ");
+        bicicleta.mostrarInformacion();
         
     }
 

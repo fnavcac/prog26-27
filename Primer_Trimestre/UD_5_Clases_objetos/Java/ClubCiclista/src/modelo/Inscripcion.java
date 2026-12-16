@@ -22,7 +22,12 @@ public class Inscripcion {
     }
     
     public void mostrarInformacion(){
-        System.out.println("Ciclista: "+ciclista+"\nRuta: "+ruta+"\nVelocidad media: "+velocidadMedia);
+        System.out.println("\nCiclista: ");
+        ciclista.mostrarInformacion();
+        
+        System.out.println("Ruta: ");
+        ruta.mostrarInformacion();
+        System.out.println("Velocidad media: "+velocidadMedia);
     }
     
     public double CalcularTiempoEstimado(){
